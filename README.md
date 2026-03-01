@@ -1,33 +1,25 @@
 # Cryptographic Contract Execution Engine (CCEE) Demo
 
-This repository contains a **demo simulation** of a Cryptographic Contract Execution Engine (CCEE) for enforcing B2B contracts automatically. The system demonstrates how payment obligations can be cryptographically committed, time-locked, and executed without manual intervention.
+A **demo simulation** of the CCEE, showing how B2B contracts can be **cryptographically committed, time-locked, and automatically executed** without manual intervention. Breach proofs are generated for contracts that fail.
 
----
+**Live Demo:** [https://ccee.vercel.app](https://ccee.vercel.app)
 
 ## Features
 
-- Create contracts with **payer, payee, amount, and due date**.
-- Automatic execution simulation for **Committed → Executed/Breached** status.
-- Cryptographic **breach proof** generated for every failed contract.
-- Professional, readable dashboard for quick overview.
-- Fully **frontend + backend** simulation, deployable locally or on Vercel.
-
----
+- Create contracts with **payer, payee, amount, and due date**  
+- Dashboard shows **Committed → Executed / Breached** status in real time  
+- Cryptographic **breach proof** for failed contracts  
+- Professional, practical interface suitable for B2B demos  
 
 ## Tech Stack
 
-- **Frontend**: HTML, CSS, Vanilla JS
-- **Backend**: Node.js, Express.js, Node-Cron
-- **Crypto**: SHA-256 hashes (built-in Node.js `crypto` module)
-- **Hosting**: Vercel (frontend + serverless API)
-- **Package Management**: npm
+- **Frontend:** HTML, CSS, Vanilla JS  
+- **Backend:** Node.js, Express.js, Node-Cron  
+- **Crypto:** SHA-256 hashes (Node.js `crypto` module)  
+- **Hosting:** Vercel  
 
----
+## Notes
 
-## Getting Started (Local)
-
-1. **Clone the repository:**
-
-```bash
-git clone https://github.com/your-username/ccee-demo.git
-cd ccee-demo
+- Demo uses **in-memory storage**, resets on page reload.  
+- Due dates in format: `YYYY-MM-DD HH:MM`, use near-future times to test execution/breach.  
+- Breach proofs are **SHA-256 hashes** of the contract + timestamp.  
